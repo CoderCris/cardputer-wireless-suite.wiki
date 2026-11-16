@@ -66,7 +66,7 @@ walks the key list **twice**: modifiers first, then printable keys, so that
   `M5Cardputer.begin()` calls `Keyboard.begin()`, and only `M5Cardputer.update()`
   scans it. With plain `M5.update()` the key list stays empty forever.
 
-## Ghosting test (not yet done)
+## Ghosting test
 
 A matrix without per-key diodes shows **ghost keys**: pressing three corners of a
 rectangle in the *scan* grid makes the fourth read as pressed. Columns must have
@@ -76,3 +76,8 @@ the same parity for a visible rectangle to be a scan rectangle.
 2. Press `t`, `u` and `f` together.
 3. If an `h` appears, there are no diodes.
 4. Repeat with `q`, `e`, `SHIFT` → ghost `s` to rule out coincidence.
+
+**Result [HW] (2026-11-06, one unit):** no ghost key in either rectangle. This
+does **not** prove there are diodes: if the decoder outputs are push-pull, the
+ghost path is a high-to-low short through the keys and the column may not fall
+cleanly to 0. The schematic decides; see [[Open Questions]].

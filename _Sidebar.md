@@ -1,6 +1,7 @@
-**Cardputer V1 notes**
+**Cardputer Wireless Suite**
 
 - [[Home]]
+- [[Roadmap]]
 - [[Hardware Overview]]
 - [[SPI: Pads, Buses and Controllers|SPI-Pads-Buses-Controllers]]
 - [[Keyboard Matrix]]
